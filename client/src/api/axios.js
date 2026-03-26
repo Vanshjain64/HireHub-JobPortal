@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-    baseURL: import.meta.env.VITE_API_URL, // Your Backend URL
+    baseURL: `${import.meta.env.VITE_API_URL}/api`, // Your Backend URL
 });
 
 API.interceptors.request.use(
